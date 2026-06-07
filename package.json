@@ -39,6 +39,15 @@
     "macos"
   ],
   "license": "MIT",
+  "author": "Julio Cesar Ody",
+  "homepage": "https://github.com/juliocesar/cajupdf#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juliocesar/cajupdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juliocesar/cajupdf/issues"
+  },
   "scripts": {
     "build": "vite build",
     "dev": "vite build --watch",
