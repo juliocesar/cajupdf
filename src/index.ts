@@ -1,0 +1,12 @@
+export { extractPdf } from './lib/extract-pdf'
+export { parsePDF } from './lib/text'
+export { extractImages } from './lib/images'
+export { toMarkdown } from './lib/markdown'
+export { slugify } from './lib/slugify'
+export { resolveOutputNames } from './lib/resolve-output-names'
+
+export type { ExtractPdfOptions, ExtractPdfResult } from './lib/extract-pdf'
+export type { ParsedPDF, ParseProgress, ProgressCallback } from './lib/text'
+export type { ExtractedImage } from './lib/images'
+export type { ToMarkdownOptions } from './lib/markdown'
+export type { OutputNames, ResolveOutputNamesOptions } from './lib/resolve-output-names'
